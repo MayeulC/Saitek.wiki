@@ -18,11 +18,14 @@ This will remap the mouse's buttons, allowing you to make use of the horizontal
 scrollwheel (a must !), and disable the mode button, which usually behaves like
 it's always on, and confuses X11, which causes freezes, lags, unresponsiveness, etc...
 
-USb Protocol
+USB Protocol
 ============
 All the "extra" functionality of this mouse is handled with USB control URBs.
 Here is some information in case someone else wants to implement it.
-These are for (initially, at least) the device 06a3:0cfa (visible in lsusb)
+These are confirmed to work for the following devices (visible in `lsusb`):
+    06a3:0cfa
+    06a3:0cd9
+Confirmation is pending for the `0738:1709` R.A.T.9.
 
 Query battery level
 -------------------
