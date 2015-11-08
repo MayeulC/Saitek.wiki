@@ -23,6 +23,7 @@ USB Protocol
 All the "extra" functionality of this mouse is handled with USB control URBs.
 Here is some information in case someone else wants to implement it.
 These are confirmed to work for the following devices (visible in `lsusb`):
+
     06a3:0cfa
     06a3:0cd9
 Confirmation is pending for the `0738:1709` R.A.T.9.
